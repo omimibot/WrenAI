@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.1](https://github.com/Canner/WrenAI/compare/wren-v0.19.0...wren-v0.19.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **wren:** skip Nullable wrapper for non-nullable types in ClickHouse CAST(NULL AS T) ([#2918](https://github.com/Canner/WrenAI/issues/2918)) ([3aa3405](https://github.com/Canner/WrenAI/commit/3aa34050e3429cd041b61d37d896c0e49cdf79f4))
+
 ## [0.19.0](https://github.com/Canner/WrenAI/compare/wren-v0.18.1...wren-v0.19.0) (2026-12-18)
 
 
